@@ -128,7 +128,7 @@ hilang1.addEventListener('click', () => {
     // PESAN YANG AKAN DIKETIK
     // ================================
 
-    const txt = `Halo sayang. ${pesan}`
+    const txt = `Hai. ${pesan}`
 
 
     // ================================

@@ -35,7 +35,7 @@ jam.innerHTML = `${hour}:${minutes}`
 
 const pengirim = "beloved"
 
-const pesan = `Happy birthday, my love! Today is all about you, the person who makes my days so much brighter. Thank you for being born, for being here, and for letting me be part of your life. I wish you good health, a happy heart, and all the things you’ve been quietly hoping for. May this new age be kind to you, and may every dream of yours slowly come true. I’m so proud of you, and I hope I get to celebrate many, many more birthdays with you. I love you more than words can ever explain. 🎂🫶🏻`
+const pesan = `Happy birthday, my love! Today is all about you, the person who makes my days so much brighter. Thank you for being born, for being here, and for letting me be part of your life. I wish you good health, a happy heart, and all the things you’ve been quietly hoping for. May this new age be kind to you, and may every dream of yours slowly come true. I’m so proud of you, and I hope I get to celebrate many, many more birthdays with you. I love you more than words can ever explain.`
 
 
 if (pengirim) {
@@ -128,7 +128,7 @@ hilang1.addEventListener('click', () => {
     // PESAN YANG AKAN DIKETIK
     // ================================
 
-    const txt = `Halo, ${result.value.login} sayang. ${pesan}`
+    const txt = `Halo sayang. ${pesan}`
 
 
     // ================================
